@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="imagenes/icono2.jpg">
+    <title>💖Un correo para ti💖</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="screen active" id="screen1">
+    <h2>Hola, te llegó un correo</h2>
+    <img src="imagenes/conejo.png" alt="Correo" class="main-img" onclick="nextScreen(2)">
+    </div>
+    <div class="screen" id="screen2">
+    <h2>Una cartita para ti</h2>
+    <img src="imagenes/sobre.png" alt="Carta" class="main-img" onclick="nextScreen(3)">
+    </div>
+    <div class="screen" id="screen3">
+    <h2>¡Ábrelo!</h2>
+    <img src="imagenes/sobre abierto.png" alt="Sobre" class="main-img" onclick="nextScreen(4)">
+    </div>
+    <div class="screen" id="screen4">
+    <h2>¿Qué dirá?</h2>
+    <img src="imagenes/carta.png" alt="Carta lista" class="main-img" onclick="nextScreen(5)">
+    </div>
+    <div class="screen" id="screen5">
+    <div class="card">
+        <h3>Hola Bonita,</h3>
+        <p>No se como empezar en si pero me llena el corazon al hacerte estos mini detalles y ojala pueda regalarte mas de estos detalles para que me regales a la distancia una sonrisa tuya💕.</p>
+        <p>Me gusta la forma en que hablas, cómo me haces reír
+        incluso cuando no tengo ganas, y esa tranquilidad
+        que me das sin siquiera intentarlo. A veces pienso
+        en vos sin motivo, solo porque sí, y
+        me descubro sonriendo como boludo.</p>
+        <p>Capaz no sea la gran cosa lo que hice pero quería hacer algo diferente y con las herramientas que tengo tanto en mi cabeza como físico también.
+        Quiero que estemos bien y la luchemos los dos, y no solo vos cómo antes, voy a estar para vos así como estuviste para mí, capaz tenga mi autismo pero te juro que a mí forma voy a estar para vos y solo pido paciencia pq también aprendo de a poco gracias a vos amor.
+        </p>
+        <p>Para mí sigue siendo como un sueño el poder decirte de nuevo "Amor" o escuchar de tu hermosa voz ese "Te amo", me vuelve loco la idea de tenerte nuevamente en mi vida y la verdad que voy a dar todo nuevamente pido paciencia pq soy muy alborotado y juguetón me cuesta a veces ponerme serio pero es pq me emociona muchas cosas y que a veces no puedo controlarme, gracias de corazón por dejarme arreglar lo que hice, ojalá te guste lo que cree para preguntarte lo más importante</p>
+        <p>Te hice este detalle para agradecerte todo el amor que me estuviste brindando y también la oportunidad de poder estar y compartir cosas con vos 💕
+Quería preguntarte muchas cosas acá pero prefiero hacerlo simplemente con una pregunta muy importante... 
+¿Querés volver a ser mi novia? 💕💐</p>
+    </div>
+    <div style="text-align: center;">
+        <button class="return-btn" onclick="nextScreen(1)">🔙 Regresar</button>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+<div class="hearts">
+    <span>🤍</span>
+    <span>💕</span>
+    <span>💖</span>
+    <span>🤍</span>
+    <span>💗</span>
+    <span>💕</span>
+    <span>🤍</span>
+    <span>💖</span>
+</div>
+</html>
